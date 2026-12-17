@@ -1,5 +1,7 @@
 # Reun Browser
 
+[![Reun Browser for Mac](https://reun.dev/assets/social.jpg)](https://reun.dev)
+
 A web browser for Apple Silicon Macs, built on Chromium (Electron): tabs in a sidebar, folders and
 projects, split view, a password manager with passkeys, content blocking, and a built-in AI agent
 that can work in your tabs.
